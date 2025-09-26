@@ -1,0 +1,19 @@
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 5px rgb(44, 87, 228);
+}
+
+h2 {
+    text-align: right;
+    text-transform: lowercase;
+}
+
+h3 {
+    text-align: left;
+}
+
+p:first-of-type {
+    word-spacing: 10px;
+}
